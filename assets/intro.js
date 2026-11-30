@@ -1,5 +1,5 @@
 (function(){var s=document.getElementById("stage"),cv=document.getElementById("dots"),cx=cv.getContext("2d"),side=document.getElementById("sideImg"),raf=0,tm=0;
-var img=new Image();img.src="../assets/icon-1024.png";var N=44;
+var img=new Image();img.src="../assets/uta-1024.png";var N=44;
 /* dots are sampled through the SAME rounded shape as the finished logo, so it never starts as a square */
 function build(){var t=document.createElement("canvas");t.width=t.height=N;var c=t.getContext("2d");c.beginPath();
  var r=N*.227;c.moveTo(r,0);c.arcTo(N,0,N,N,r);c.arcTo(N,N,0,N,r);c.arcTo(0,N,0,0,r);c.arcTo(0,0,N,0,r);c.closePath();c.clip();c.drawImage(img,0,0,N,N);
