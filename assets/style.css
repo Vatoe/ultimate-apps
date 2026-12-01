@@ -140,6 +140,9 @@ html,body{max-width:100%;overflow-x:hidden}img{max-width:100%}.shot>*{min-width:
 .stage.go .side img{animation:solidIn .7s calc(var(--D) + 6.1s) ease both}
 @keyframes solidIn{from{opacity:0}to{opacity:1}}
 @keyframes sideIn{0%,70%{width:0;margin-right:0}76%,100%{width:1.5em;margin-right:.45em}}
+/* six menu links: keep them on screen on small phones */
+@media (max-width:480px){header.top nav{font-size:13px;gap:6px 10px;flex-wrap:wrap}header.top .wrap{padding-left:16px;padding-right:16px}}
+@media (max-width:400px){header.top .wrap>img{display:none}}
 .stage.go~/* no JS or reduced motion: show the finished state */
 .stage:not(.go) .big{display:none}
 .stage:not(.go) .L,.stage:not(.go) .x>span{opacity:1;filter:none;transform:none}
