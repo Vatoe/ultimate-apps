@@ -97,6 +97,7 @@ a.see:hover{border-color:var(--gold)}a.see:hover span{transform:translateX(4px)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:18px 0 0;padding:0;list-style:none}
 .chips a{display:inline-block;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 14px;text-decoration:none;font-size:15px;transition:border-color .2s ease,transform .2s ease}
 .chips a:hover{border-color:var(--gold);transform:translateY(-2px)}
+.chips.plain a{border-color:transparent;background:none}.chips.plain a:hover{border-color:transparent;text-decoration:underline;text-underline-offset:4px}
 @media (max-width:640px){.shot,.shot:nth-of-type(even){grid-template-columns:1fr;gap:18px;text-align:center}.shot:nth-of-type(even) .phone{order:0}.phone{max-width:240px;margin:0 auto}}
 @media (max-width:480px){header.top a.brand{display:none}header.top nav{margin-left:0;gap:12px}header.top .wrap{justify-content:flex-start}}
 
