@@ -41,6 +41,8 @@ header.top nav a:hover::after,header.top nav a[aria-current=page]::after{transfo
 .hero h1{animation-delay:.08s}.hero .tag{animation-delay:.14s}.hero .lede{animation-delay:.2s}.hero .cta{animation-delay:.3s}.hero .trust{animation-delay:.4s}
 h1.gold{font-size:clamp(30px,6.4vw,46px);background:linear-gradient(110deg,var(--gold2),var(--gold),var(--gold2),var(--gold));background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:up .7s ease both,sheen 7s linear infinite}
 .lede{font-size:19px;color:var(--text);max-width:34em;margin:10px auto 0;opacity:.92}
+/* the line under the big title is a tagline: smaller than the title so the title keeps its presence */
+.stage~h1.gold{font-size:clamp(20px,3.8vw,30px);margin:6px 0 4px}
 .cta{margin-top:22px;display:flex;flex-wrap:wrap;gap:6px 10px;justify-content:center}
 .btn{transition:transform .2s ease,background .2s ease,box-shadow .2s ease,color .2s ease}
 .btn:hover{transform:translateY(-2px)}
@@ -140,8 +142,8 @@ html,body{max-width:100%;overflow-x:hidden}img{max-width:100%}.shot>*{min-width:
 .stage.go .side img{animation:solidIn .7s calc(var(--D) + 6.1s) ease both}
 @keyframes solidIn{from{opacity:0}to{opacity:1}}
 @keyframes sideIn{0%,70%{width:0;margin-right:0}76%,100%{width:1.5em;margin-right:.45em}}
-/* six menu links: keep them on screen on small phones */
-@media (max-width:480px){header.top nav{font-size:13px;gap:6px 10px;flex-wrap:wrap}header.top .wrap{padding-left:16px;padding-right:16px}}
+/* seven menu links: keep them on screen on small phones */
+@media (max-width:480px){header.top nav{font-size:12px;gap:6px 9px;flex-wrap:wrap}header.top .wrap{padding-left:16px;padding-right:16px}}
 @media (max-width:400px){header.top .wrap>img{display:none}}
 .stage.go~/* no JS or reduced motion: show the finished state */
 .stage:not(.go) .big{display:none}
