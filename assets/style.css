@@ -38,7 +38,7 @@ header.top nav a:hover::after,header.top nav a[aria-current=page]::after{transfo
 /* the page you are on: a small gold dot under its menu link (hover still draws the underline) */
 header.top nav a[aria-current=page]::after{left:50%;right:auto;bottom:-8px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--gold);transform:none;transition:none}
 .hero{padding:52px 0 14px}
-.hero img{animation:bob 6s ease-in-out infinite,glow 6s ease-in-out infinite}
+.hero img{box-shadow:0 8px 30px rgba(0,0,0,.35)}
 .hero h1,.hero .lede,.hero .cta,.hero .trust,.hero .tag{animation:up .7s ease both}
 .hero h1{animation-delay:.08s}.hero .tag{animation-delay:.14s}.hero .lede{animation-delay:.2s}.hero .cta{animation-delay:.3s}.hero .trust{animation-delay:.4s}
 h1.gold{font-size:clamp(30px,6.4vw,46px);background:linear-gradient(110deg,var(--gold2),var(--gold),var(--gold2),var(--gold));background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:up .7s ease both,sheen 7s linear infinite}
@@ -79,7 +79,7 @@ details>div{padding:0 20px 16px;animation:up .3s ease both}
 .js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease var(--d,0s),transform .7s ease var(--d,0s)}
 .js .rv.in{opacity:1;transform:none}
 .mini-hero{padding:34px 0 6px;text-align:center}
-.mini-hero img{width:84px;height:84px;border-radius:19px;animation:bob 6s ease-in-out infinite,glow 6s ease-in-out infinite}
+.mini-hero img{width:84px;height:84px;border-radius:19px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
 .mini-hero h1{margin-top:14px;animation:up .6s ease both}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}h1.gold{-webkit-text-fill-color:var(--gold2);background:none}}
 header.top a.brand{white-space:nowrap}header.top nav a{white-space:nowrap}
